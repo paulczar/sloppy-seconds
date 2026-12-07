@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:50:55.296Z",
+  "generated_at": "2026-12-07T03:26:58.666Z",
   "entries": {
     "ariec61850": {
       "stars": 9,
@@ -11,7 +11,7 @@
       "language": "C#",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:47.998Z"
+      "fetched_at": "2026-12-07T03:26:51.846Z"
     },
     "assettocorsa-competizione-server": {
       "stars": 16,
@@ -23,31 +23,31 @@
       "language": "C",
       "default_branch": "main",
       "latest_release": "0.3.270",
-      "fetched_at": "2026-12-06T21:50:48.068Z"
+      "fetched_at": "2026-12-07T03:26:51.836Z"
     },
     "bl2-re-based": {
       "stars": 13,
       "forks": 1,
-      "open_issues": 44,
-      "pushed_at": "2026-12-06T21:21:22Z",
+      "open_issues": 2,
+      "pushed_at": "2026-12-07T00:18:58Z",
       "archived": false,
       "license": null,
       "language": "Rust",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:48.015Z"
+      "fetched_at": "2026-12-07T03:26:51.817Z"
     },
     "cadcraft": {
-      "stars": 8826,
-      "forks": 3647,
-      "open_issues": 1351,
-      "pushed_at": "2026-12-06T14:36:21Z",
+      "stars": 8830,
+      "forks": 3649,
+      "open_issues": 1362,
+      "pushed_at": "2026-12-07T01:31:56Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.21.0",
-      "fetched_at": "2026-12-06T21:50:48.123Z"
+      "fetched_at": "2026-12-07T03:26:51.851Z"
     },
     "capplusplus": {
       "stars": 0,
@@ -59,7 +59,7 @@
       "language": "Python",
       "default_branch": "main",
       "latest_release": "v0.2.0",
-      "fetched_at": "2026-12-06T21:50:48.553Z"
+      "fetched_at": "2026-12-07T03:26:52.246Z"
     },
     "chlorine-server": {
       "stars": 18,
@@ -71,7 +71,7 @@
       "language": "HIP",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:48.594Z"
+      "fetched_at": "2026-12-07T03:26:52.289Z"
     },
     "claw-code-main": {
       "stars": 0,
@@ -83,7 +83,7 @@
       "language": "Rust",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:48.510Z"
+      "fetched_at": "2026-12-07T03:26:52.264Z"
     },
     "catcard": {
       "stars": 15,
@@ -95,7 +95,7 @@
       "language": "Rust",
       "default_branch": "master",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:48.620Z"
+      "fetched_at": "2026-12-07T03:26:52.289Z"
     },
     "codex-artifacts": {
       "stars": 1,
@@ -107,7 +107,7 @@
       "language": "TypeScript",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:49.014Z"
+      "fetched_at": "2026-12-07T03:26:52.646Z"
     },
     "debug-clean-room-rebuild-proof": {
       "stars": 0,
@@ -119,7 +119,7 @@
       "language": "JavaScript",
       "default_branch": "main",
       "latest_release": "v0.1.0",
-      "fetched_at": "2026-12-06T21:50:49.087Z"
+      "fetched_at": "2026-12-07T03:26:52.655Z"
     },
     "claw-code-parity": {
       "stars": 0,
@@ -135,40 +135,40 @@
       "stale": true
     },
     "deckcraft": {
-      "stars": 5102,
-      "forks": 2907,
-      "open_issues": 1069,
+      "stars": 5104,
+      "forks": 2908,
+      "open_issues": 1070,
       "pushed_at": "2026-12-06T12:18:08Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.20.0",
-      "fetched_at": "2026-12-06T21:50:49.232Z"
+      "fetched_at": "2026-12-07T03:26:52.789Z"
     },
     "designcraft": {
       "stars": 5520,
-      "forks": 3716,
-      "open_issues": 1452,
-      "pushed_at": "2026-12-06T18:48:03Z",
+      "forks": 3715,
+      "open_issues": 1453,
+      "pushed_at": "2026-12-07T02:34:15Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.22.0",
-      "fetched_at": "2026-12-06T21:50:49.763Z"
+      "fetched_at": "2026-12-07T03:26:53.282Z"
     },
     "filmcraft": {
-      "stars": 19572,
-      "forks": 7786,
+      "stars": 19579,
+      "forks": 7790,
       "open_issues": 2623,
-      "pushed_at": "2026-12-06T21:19:24Z",
+      "pushed_at": "2026-12-07T02:52:28Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.21.0",
-      "fetched_at": "2026-12-06T21:50:49.729Z"
+      "fetched_at": "2026-12-07T03:26:53.241Z"
     },
     "diagonal-glo-qc": {
       "stars": 1,
@@ -180,19 +180,19 @@
       "language": "Rust",
       "default_branch": "master",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:49.724Z"
+      "fetched_at": "2026-12-07T03:26:53.246Z"
     },
     "effectcraft": {
-      "stars": 9601,
-      "forks": 4801,
-      "open_issues": 1551,
-      "pushed_at": "2026-12-06T20:39:09Z",
+      "stars": 9611,
+      "forks": 4803,
+      "open_issues": 1554,
+      "pushed_at": "2026-12-07T03:20:45Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.26.0",
-      "fetched_at": "2026-12-06T21:50:49.680Z"
+      "fetched_at": "2026-12-07T03:26:53.312Z"
     },
     "frankennumpy": {
       "stars": 0,
@@ -243,67 +243,67 @@
       "language": "Rust",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:50.152Z"
+      "fetched_at": "2026-12-07T03:26:53.721Z"
     },
     "frankenredis": {
       "stars": 30,
       "forks": 6,
       "open_issues": 2,
-      "pushed_at": "2026-12-06T05:02:45Z",
+      "pushed_at": "2026-12-07T02:57:50Z",
       "archived": false,
       "license": null,
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.3.0",
-      "fetched_at": "2026-12-06T21:50:50.527Z"
+      "fetched_at": "2026-12-07T03:26:54.186Z"
     },
     "frankenpandas": {
       "stars": 22,
       "forks": 8,
       "open_issues": 2,
-      "pushed_at": "2026-12-06T18:08:23Z",
+      "pushed_at": "2026-12-07T02:06:03Z",
       "archived": false,
       "license": null,
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.7.1",
-      "fetched_at": "2026-12-06T21:50:50.587Z"
+      "fetched_at": "2026-12-07T03:26:54.139Z"
     },
     "gridcraft": {
-      "stars": 8058,
+      "stars": 8061,
       "forks": 3719,
-      "open_issues": 2707,
+      "open_issues": 2719,
       "pushed_at": "2026-12-06T20:30:26Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.20.0",
-      "fetched_at": "2026-12-06T21:50:50.625Z"
+      "fetched_at": "2026-12-07T03:26:54.193Z"
     },
     "frankentorch": {
       "stars": 17,
       "forks": 10,
       "open_issues": 4,
-      "pushed_at": "2026-12-06T18:08:38Z",
+      "pushed_at": "2026-12-07T03:03:37Z",
       "archived": false,
       "license": null,
       "language": "Rust",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:50.553Z"
+      "fetched_at": "2026-12-07T03:26:54.169Z"
     },
     "hestia": {
       "stars": 4,
       "forks": 0,
-      "open_issues": 7,
+      "open_issues": 6,
       "pushed_at": "2026-12-06T18:13:58Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Python",
       "default_branch": "master",
       "latest_release": "v2.0.1",
-      "fetched_at": "2026-12-06T21:50:51.084Z"
+      "fetched_at": "2026-12-07T03:26:54.637Z"
     },
     "jocforge": {
       "stars": 11,
@@ -315,19 +315,19 @@
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v1.2.0",
-      "fetched_at": "2026-12-06T21:50:51.084Z"
+      "fetched_at": "2026-12-07T03:26:54.581Z"
     },
     "lightcraft": {
-      "stars": 16772,
+      "stars": 16777,
       "forks": 6296,
-      "open_issues": 1986,
+      "open_issues": 1991,
       "pushed_at": "2026-12-06T20:28:26Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.22.0",
-      "fetched_at": "2026-12-06T21:50:51.091Z"
+      "fetched_at": "2026-12-07T03:26:54.668Z"
     },
     "infamous": {
       "stars": 15,
@@ -339,7 +339,7 @@
       "language": null,
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:51.045Z"
+      "fetched_at": "2026-12-07T03:26:54.607Z"
     },
     "macintosh": {
       "stars": 0,
@@ -351,7 +351,7 @@
       "language": "TypeScript",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:51.485Z"
+      "fetched_at": "2026-12-07T03:26:55.096Z"
     },
     "llvm-native": {
       "stars": 0,
@@ -363,7 +363,7 @@
       "language": "Rust",
       "default_branch": "master",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:51.514Z"
+      "fetched_at": "2026-12-07T03:26:55.103Z"
     },
     "mica-nt": {
       "stars": 3,
@@ -375,19 +375,19 @@
       "language": "C++",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:51.523Z"
+      "fetched_at": "2026-12-07T03:26:55.109Z"
     },
     "lopsy-art": {
       "stars": 16,
       "forks": 1,
-      "open_issues": 9,
-      "pushed_at": "2026-12-06T20:36:24Z",
+      "open_issues": 7,
+      "pushed_at": "2026-12-06T22:01:37Z",
       "archived": false,
       "license": null,
       "language": "TypeScript",
       "default_branch": "main",
       "latest_release": "screenshot-temp",
-      "fetched_at": "2026-12-06T21:50:51.644Z"
+      "fetched_at": "2026-12-07T03:26:55.063Z"
     },
     "open-atomic-bomberman-97": {
       "stars": 5,
@@ -399,7 +399,7 @@
       "language": "C++",
       "default_branch": "main",
       "latest_release": "v1.0.0",
-      "fetched_at": "2026-12-06T21:50:51.991Z"
+      "fetched_at": "2026-12-07T03:26:55.492Z"
     },
     "open-claude-code-v2": {
       "stars": 4,
@@ -411,7 +411,7 @@
       "language": "TypeScript",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:52.093Z"
+      "fetched_at": "2026-12-07T03:26:55.551Z"
     },
     "nrf54-arduino-core": {
       "stars": 56,
@@ -423,7 +423,7 @@
       "language": "C",
       "default_branch": "main",
       "latest_release": "v1.0.24",
-      "fetched_at": "2026-12-06T21:50:52.073Z"
+      "fetched_at": "2026-12-07T03:26:55.502Z"
     },
     "omega-strain-reimplementation": {
       "stars": 1,
@@ -435,34 +435,34 @@
       "language": "C++",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:52.007Z"
+      "fetched_at": "2026-12-07T03:26:55.495Z"
     },
     "open-claude-code": {
-      "stars": 587,
+      "stars": 588,
       "forks": 180,
-      "open_issues": 22,
+      "open_issues": 23,
       "pushed_at": "2026-12-01T03:11:59Z",
       "archived": false,
       "license": "MIT",
       "language": "JavaScript",
       "default_branch": "main",
       "latest_release": "v2.1.4",
-      "fetched_at": "2026-12-06T21:50:52.485Z"
+      "fetched_at": "2026-12-07T03:26:56.101Z"
     },
     "pdfcraft": {
-      "stars": 22635,
-      "forks": 7978,
-      "open_issues": 4334,
+      "stars": 22663,
+      "forks": 7982,
+      "open_issues": 4352,
       "pushed_at": "2026-12-06T21:11:16Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.23.2",
-      "fetched_at": "2026-12-06T21:50:52.520Z"
+      "fetched_at": "2026-12-07T03:26:56.016Z"
     },
     "open-joc": {
-      "stars": 281,
+      "stars": 282,
       "forks": 5,
       "open_issues": 0,
       "pushed_at": "2026-12-06T11:14:57Z",
@@ -471,7 +471,7 @@
       "language": "Rust",
       "default_branch": "master",
       "latest_release": "v0.21.0",
-      "fetched_at": "2026-12-06T21:50:52.504Z"
+      "fetched_at": "2026-12-07T03:26:55.992Z"
     },
     "open-zcode-computer-use": {
       "stars": 1,
@@ -483,7 +483,7 @@
       "language": "Swift",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:52.462Z"
+      "fetched_at": "2026-12-07T03:26:56.048Z"
     },
     "pixellect": {
       "stars": 0,
@@ -512,16 +512,16 @@
       "stale": true
     },
     "photocraft": {
-      "stars": 83335,
-      "forks": 14587,
-      "open_issues": 7311,
-      "pushed_at": "2026-12-06T21:50:51Z",
+      "stars": 83371,
+      "forks": 14590,
+      "open_issues": 7353,
+      "pushed_at": "2026-12-07T03:25:56Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
-      "latest_release": "v0.24.1",
-      "fetched_at": "2026-12-06T21:50:52.998Z"
+      "latest_release": "v0.24.2",
+      "fetched_at": "2026-12-07T03:26:56.487Z"
     },
     "prism-x": {
       "stars": 0,
@@ -533,7 +533,7 @@
       "language": "C++",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:52.959Z"
+      "fetched_at": "2026-12-07T03:26:56.455Z"
     },
     "rashid": {
       "stars": 5,
@@ -545,7 +545,7 @@
       "language": "C",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:53.374Z"
+      "fetched_at": "2026-12-07T03:26:56.892Z"
     },
     "psychic-cleaners": {
       "stars": 0,
@@ -557,7 +557,7 @@
       "language": "Python",
       "default_branch": "main",
       "latest_release": "v20260718-2",
-      "fetched_at": "2026-12-06T21:50:53.419Z"
+      "fetched_at": "2026-12-07T03:26:56.840Z"
     },
     "rav4-apps": {
       "stars": 0,
@@ -569,7 +569,7 @@
       "language": "Java",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:53.350Z"
+      "fetched_at": "2026-12-07T03:26:56.870Z"
     },
     "puremp": {
       "stars": 4,
@@ -581,7 +581,7 @@
       "language": "Rust",
       "default_branch": "master",
       "latest_release": "v0.3.3",
-      "fetched_at": "2026-12-06T21:50:53.452Z"
+      "fetched_at": "2026-12-07T03:26:56.899Z"
     },
     "rongta-f11-open": {
       "stars": 0,
@@ -593,7 +593,7 @@
       "language": "Go",
       "default_branch": "main",
       "latest_release": "v1.3.0",
-      "fetched_at": "2026-12-06T21:50:53.857Z"
+      "fetched_at": "2026-12-07T03:26:57.266Z"
     },
     "snes-dsp1": {
       "stars": 0,
@@ -605,7 +605,7 @@
       "language": "C++",
       "default_branch": "main",
       "latest_release": "v1.1.0",
-      "fetched_at": "2026-12-06T21:50:53.825Z"
+      "fetched_at": "2026-12-07T03:26:57.339Z"
     },
     "snaggletooth": {
       "stars": 5,
@@ -617,7 +617,7 @@
       "language": "C++",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:53.819Z"
+      "fetched_at": "2026-12-07T03:26:57.322Z"
     },
     "rustygb": {
       "stars": 0,
@@ -629,7 +629,7 @@
       "language": "Rust",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:53.884Z"
+      "fetched_at": "2026-12-07T03:26:57.276Z"
     },
     "stars-2026": {
       "stars": 2,
@@ -641,7 +641,7 @@
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.0.1-skeleton",
-      "fetched_at": "2026-12-06T21:50:54.260Z"
+      "fetched_at": "2026-12-07T03:26:57.751Z"
     },
     "snes-spc700-boot-rom": {
       "stars": 0,
@@ -653,7 +653,7 @@
       "language": "Python",
       "default_branch": "main",
       "latest_release": "v1.0.0",
-      "fetched_at": "2026-12-06T21:50:54.323Z"
+      "fetched_at": "2026-12-07T03:26:57.762Z"
     },
     "star-trek-bridge-simulator": {
       "stars": 1,
@@ -669,28 +669,28 @@
       "stale": true
     },
     "soundcraft": {
-      "stars": 4703,
-      "forks": 2719,
-      "open_issues": 938,
+      "stars": 4709,
+      "forks": 2718,
+      "open_issues": 942,
       "pushed_at": "2026-12-06T14:20:03Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.21.0",
-      "fetched_at": "2026-12-06T21:50:54.314Z"
+      "fetched_at": "2026-12-07T03:26:57.802Z"
     },
     "vectorcraft": {
-      "stars": 12375,
-      "forks": 5827,
-      "open_issues": 1499,
-      "pushed_at": "2026-12-06T21:49:17Z",
+      "stars": 12383,
+      "forks": 5825,
+      "open_issues": 1501,
+      "pushed_at": "2026-12-07T02:28:16Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.25.2",
-      "fetched_at": "2026-12-06T21:50:54.778Z"
+      "fetched_at": "2026-12-07T03:26:58.224Z"
     },
     "symdev": {
       "stars": 1,
@@ -702,7 +702,7 @@
       "language": "Rust",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:54.733Z"
+      "fetched_at": "2026-12-07T03:26:58.187Z"
     },
     "tier0-goldsrc": {
       "stars": 0,
@@ -714,7 +714,7 @@
       "language": "C++",
       "default_branch": "main",
       "latest_release": "v1.8.4",
-      "fetched_at": "2026-12-06T21:50:54.717Z"
+      "fetched_at": "2026-12-07T03:26:58.196Z"
     },
     "wages-of-war": {
       "stars": 0,
@@ -726,7 +726,7 @@
       "language": "Rust",
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:54.708Z"
+      "fetched_at": "2026-12-07T03:26:58.233Z"
     },
     "zoom-f8-ble-protocol": {
       "stars": 7,
@@ -738,19 +738,19 @@
       "language": null,
       "default_branch": "main",
       "latest_release": null,
-      "fetched_at": "2026-12-06T21:50:55.296Z"
+      "fetched_at": "2026-12-07T03:26:58.666Z"
     },
     "wordcraft": {
-      "stars": 19042,
-      "forks": 5289,
-      "open_issues": 4071,
-      "pushed_at": "2026-12-06T21:36:10Z",
+      "stars": 19048,
+      "forks": 5291,
+      "open_issues": 4082,
+      "pushed_at": "2026-12-07T03:18:36Z",
       "archived": false,
       "license": "Apache-2.0",
       "language": "Rust",
       "default_branch": "main",
       "latest_release": "v0.20.1",
-      "fetched_at": "2026-12-06T21:50:55.238Z"
+      "fetched_at": "2026-12-07T03:26:58.629Z"
     }
   }
 }
